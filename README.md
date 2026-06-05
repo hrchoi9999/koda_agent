@@ -1,2 +1,2 @@
-# koda_agent
+# kosa_agent
 aiagent project
